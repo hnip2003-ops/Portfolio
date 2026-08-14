@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPortfolio | ICT Undergraduate</title>
+    
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-code"></span> NIPUN.
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">
+                    <i class="far fa-moon"></i>
+                </button>
+                <a href="cv.pdf" download class="btn btn-primary btn-sm">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-text">
+                <p class="greeting">Hi there! 👋, I'm</p>
+                <h1 class="hero-title">
+                    Nipun Perera<br>
+                    <span class="text-orange">ICT Undergraduate</span>
+                </h1>
+                <p class="hero-description">
+                    I build responsive, user-friendly websites and software solutions that deliver great user experiences while studying ICT at University of Vavuniya.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        View My Work <i class="fas fa-arrow-right"></i>
+                    </a>
+                    
+                </div>
+
+                <!-- Find me on (Twitter & Instagram Removed) -->
+                <div class="social-find">
+                    <span>Find me on</span>
+                    <div class="social-icons">
+                        <a href="https://github.com/settings/profile" target="_blank" class="social-icon github" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/yourprofile" target="_blank" class="social-icon linkedin" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Image & Blob Backdrop -->
+            <div class="hero-image-wrapper">
+                <div class="blob-bg"></div>
+                <img src="profile.png" alt="Profile Avatar" class="profile-img">
+                
+                 
+            </div>
+        </section>
+
+        <!-- Bottom Dashboard Cards Grid -->
+        <section class="cards-grid">
+            
+            <!-- Card 1: About Me -->
+            <div id="about" class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <i class="fas fa-user text-orange"></i>
+                        <h3>About Me</h3>
+                    </div>
+                </div>
+                <p class="card-text">
+                    I'm a passionate Information & Communication Technology undergraduate at the Faculty of Technological Studies, University of Vavuniya. I love turning complex problems into clean, functional code.
+                </p>
+                <a href="#contact" class="link-btn">
+                    More About Me <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- Card 2: Skills -->
+            <div id="skills" class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <i class="fas fa-code text-orange"></i>
+                        <h3>Skills</h3>
+                    </div>
+                </div>
+
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fab fa-html5 text-orange"></i> HTML / CSS</span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fab fa-js text-orange"></i> JavaScript</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fas fa-project-diagram text-orange"></i> System Analysis (UML)</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fas fa-database text-orange"></i> SQL / MySQL</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Projects -->
+            <div id="projects" class="dashboard-card">
+                <div class="card-header space-between">
+                    <div class="card-title">
+                        <i class="fas fa-briefcase text-orange"></i>
+                        <h3>Projects</h3>
+                    </div>
+                    <a href="https://github.com/yourusername" target="_blank" class="link-btn text-sm">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="projects-list">
+                    <div class="project-item">
+                        <div class="project-info">
+                            <h4>Portfolio Website</h4>
+                            <p>SAD assignment portfolio built with modern, responsive technologies.</p>
+                            <span class="tech-tag">HTML • CSS • JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-info">
+                            <h4>Library Management System</h4>
+                            <p>A web application to automate inventory and book loan tracking.</p>
+                            <span class="tech-tag">Java • MySQL • UML</span>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-info">
+                            <h4>Student Academic Portal</h4>
+                            <p>A centralized platform for managing student records and grades.</p>
+                            <span class="tech-tag">PHP • MySQL • Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>© 2026 Nipun Perera. All rights reserved.</p>
+            <p>Made with <span class="heart"></span> by Nipun Perera</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
